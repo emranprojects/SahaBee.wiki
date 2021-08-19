@@ -1,0 +1,5 @@
+SahaBee database is backed up periodically. So in case of a disaster, keep calm and run the [restore workflow](https://github.com/emranbm/SahaBee/actions/workflows/restore-production-backup.yml). Just it!  
+The restore workflow automatically restores the latest successful backup to the production server.  
+If a specific backup needs to be restored instead of the latest, give the **run id** of the corresponding [backup workflow](https://github.com/emranbm/SahaBee/actions/workflows/backup-production.yml) when triggering the restore WF.  
+The run id of a workflow can be found from the URL of it. e.g, the run id of [this backup workflow](https://github.com/emranbm/SahaBee/actions/runs/1147230694) is `1147230694`.  
+**Note:** Off course, triggering the restore WF is restricted to project members only.
