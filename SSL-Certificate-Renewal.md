@@ -1,5 +1,7 @@
 Sahabee currently uses [Let's Encrypt](https://letsencrypt.org/) for establishing a secure SSL connection.  
 Let's Encrypt currently issues 3-month certificates as a free plan. So it's necessary to keep the certificates up to date every 3 months (or more frequently) by going through the renewal process.  
+## Privilege
+Currently, the renewal procedure needs specific privileges (like access to DNS panel, etc.), which is currently is just granted to the [admin](https://github.com/emranbm).
 ## Renewal Procedure
 Here are the steps to renew `sahabee.ir` certificates in production:
 - Make sure the [certbot](https://certbot.eff.org/) is installed in your local machine.
